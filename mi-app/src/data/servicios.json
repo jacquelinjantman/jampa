@@ -1,0 +1,25 @@
+[
+    {
+        "id": 1,
+        "nombre" : "Shopping Manaira",
+        "categoria" : "Centro Comercial"
+    },
+
+    {
+        "id": 2,
+        "nombre" : "Shopping Tambiá",
+        "categoria" : "Centro Comercial"
+    },
+
+    {
+        "id": 3,
+        "nombre" : "Shopping Patteo",
+        "categoria" : "Centro Comercial"
+    },
+
+    {
+        "id": 4,
+        "nombre" : "Shopping Mag Shopping",
+        "categoria" : "Centro Comercial"
+    }
+]
